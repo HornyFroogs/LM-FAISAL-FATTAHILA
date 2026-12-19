@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>LM Faisal Fattahila | Portofolio</title>
     <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
@@ -18,10 +18,10 @@
     <input type="checkbox" id="check" />
     <div class="sidebar">
       <ul>
-        <li><a href="">Home</a></li>
-        <li><a href="">About</a></li>
-        <li><a href="">galery</a></li>
-        <li><a href="">Contact</a></li>
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Hobby">galery</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
     <nav>
@@ -39,7 +39,7 @@
     </nav>
 
     <!--menu mobile-->
-    <label for="check" class="mobile-menu"
+    <label for="check" class="mobile-menu" aria-label="Buka menu"
       ><i class="fas fa-bars fa-2x"></i
     ></label>
 
@@ -47,7 +47,7 @@
     <section class="banner" id="Home">
       <div class="container">
         <div class="poto">
-            <a href="https://www.instagram.com/fatta_ode?utm_source=qr&igsh=ZGN5NzFhd2xvcHF6"> <img src="img/profile.jpg" width="250"  /></a>
+            <a href="https://www.instagram.com/fatta_ode?utm_source=qr&igsh=ZGN5NzFhd2xvcHF6"> <img src="img/profile.jpg" width="250" alt="Foto profil" /></a>
           <h2>
             Hallo...<br />
             saya mahasiswa dari Universitas muhammadiyah buton
@@ -76,23 +76,23 @@
       <div class="container">
         <h3>Hobby</h3>
         <div class="col-4">
-          <a href="">
-            <img src="img/1122.jpg" />
+          <a href="img/1122.jpg">
+            <img src="img/1122.jpg" alt="Foto galeri hobi 1" />
           </a>
         </div>
         <div class="col-4">
-          <a href="">
-            <img src="img/222.jpg" />
+          <a href="img/222.jpg">
+            <img src="img/222.jpg" alt="Foto galeri hobi 2" />
           </a>
         </div>
         <div class="col-4">
-          <a href="">
-            <img src="img/333.jpg" />
+          <a href="img/333.jpg">
+            <img src="img/333.jpg" alt="Foto galeri hobi 3" />
           </a>
         </div>
         <div class="col-4">
-          <a href="">
-            <img src="img/4422.jpg" />
+          <a href="img/4422.jpg">
+            <img src="img/4422.jpg" alt="Foto galeri hobi 4" />
           </a>
         </div>
       </div>
@@ -103,13 +103,14 @@
       <div class="container">
     <h3>Contact</h3>
     <div class="contact1">
-          <form action="" method="post">
+          <form action="" method="post" onsubmit="event.preventDefault()">
+              <p role="note">Formulir demo; pesan belum dapat dikirim.</p>
               <p>Email (wajib diisi) *</p>
               <input type="email" name="email" id="email" placeholder="Masukkan Email Anda">
               <p>Pesan (wajib diisi) *</p>
               <textarea placeholder="Masukkan Pesan Anda"></textarea>
               <p class="txt-merah">* Bidang yang Wajib Diisi</p>
-              <input type="submit" value="Kirim" class="contact-submit">
+              <input type="submit" value="Kirim" class="contact-submit" disabled>
           </form>
           </div>
       </div>
